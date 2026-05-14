@@ -32,7 +32,7 @@ The dashboard provides insights into:
 - Year-wise content growth
 
 ## Dashboard Preview
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](Netflix_Dashboard.png)
 
 ## Author
 Pradip Das
